@@ -1,12 +1,8 @@
 ﻿internal interface ICargoService
 {
-   
-  
-    private static CargoOrder[] orders = [];
-
-    public void AddCustomer(Customer customer);
-    public void AddCourier();
-    public void CreateOrder();
-    public void CompliteOrder()
+	public void AddCustomer(Customer customer);
+    public void AddCourier(Courier couriers);
+    public void CreateOrder(CargoOrder orders);
+    public void CompleteOrder(int id);
 
 }

@@ -1,8 +1,22 @@
-﻿class Courier
+﻿using System.Diagnostics.Metrics;
+using static System.Net.Mime.MediaTypeNames;
+
+class Courier
 {
-    public int Id { get; set; }
+	private static int idCounter = 0;
+	public int Id { get; set; }
     public string Name { get; set; }
     public string Adress { get; set; }
+	public bool IsAvailable { get; set; }
+	public Courier(string name)
+	{
+		idCounter++;
+		Id = idCounter;
+		Name = name;
+		IsAvailable = true;
+	}
 
-    private static Courier[] couriers = [];
+	
+	
+	private static Courier[] couriers = [];
 }

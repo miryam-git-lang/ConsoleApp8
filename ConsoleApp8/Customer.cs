@@ -1,15 +1,17 @@
-﻿class Customer : ICargoService
+﻿class Customer 
 {
-    public int Id { get; set; }
+	private static int idCounter = 0;
+	public int Id { get; set; }
     public string Name { get; set; }
     public string Adress { get; set; }
 
-    private static Customer[] customers = [];
-    public override void AddCustomer(Customer customer)
+    public Customer(string name, string adress)
     {
-        foreach (Customer customers in Customer[])
-        {
-
-        }
+        idCounter++;
+        Id = idCounter;
+		Name = name;
+        Adress = adress;
     }
+   
+
 }
